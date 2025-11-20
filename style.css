@@ -1,0 +1,125 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: Arial, sans-serif;
+  background-color: #000;
+  color: #000;
+  text-align: center;
+}
+.Surch{
+  background: url('https://images.unsplash.com/photo-1541963463532-d68292c34b19?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80') no-repeat center center/cover;
+  height: 28vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.Surch .contant h1{
+  font-size: 3em;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #fff;
+  margin-bottom: 5px;
+}
+.Surch .contant p{
+  font-size: 1em;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #fff;
+}
+.surch-box{
+  margin-top: 10px;
+}
+.surch-box input{
+  width: 300px;
+  padding: 5px;
+  border: 2px solid #333;
+  border-radius: 5px;
+  margin-right: 10px;
+  background-color: #f0f0f055;
+  color: #fff;
+}
+.surch-box input:focus{
+  outline: none;
+}
+.surch-box input::placeholder{
+  font-size: 1em;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: #000;
+}
+.surch-box button{
+  font-weight: 600;
+  padding: 5px 20px;
+  border: none;
+  border-radius: 5px; 
+  background-color: #333a;
+  border: 2px solid #fffa;
+  color: #fff9;
+  cursor: pointer;
+}
+.surch-box button:hover{
+  background-color: #000;
+  transition: 0.3s ease-in-out;
+}
+.image-container{
+  margin: 1px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-gap: 5px;
+  padding: 10px;
+}
+.image-container .image-item{
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+  /* background-color: aqua; */
+}
+.image-container .image-item li{
+  list-style: none;
+}
+.image-container .image-item li img{
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  /* box-shadow: 0 0 10px rgba(0,0,0,1); */
+  display: block;
+}
+.image-container .image-item li img:hover{
+  transform: scale(1.1);
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+  border-radius: 0px;
+}
+.image-container .image-item li .image-info{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.258);
+  color: #fff;
+  padding: 1px;
+  box-sizing: border-box;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.image-container .image-item li .image-info h3{
+  margin: 0;
+  font-size: 1em;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  margin-left: 10px;
+}
+.image-container .image-item li .image-info a{
+  color: #fff;
+  text-decoration: none;
+  font-size: 1em;
+  float: right;
+  margin-right: 10px;
+}
+.image-container .image-item li .image-info a:hover{
+  color: #ff0;
+  transition: 0.3s ease-in-out;
+  cursor: pointer;
+}
